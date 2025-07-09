@@ -27,5 +27,8 @@
 - [Middleware 설명](Middleware)
 
 ### 🗃 데이터베이스 구조
-- [ERD 이미지](ERD-Images)
+- [ERD 이미지]<p align="center">
+  <img src="https://github.com/user-attachments/assets/c16d0cff-9a06-4fb9-b016-b76f2125a188" width="800" alt="ERD 다이어그램" />
+</p>
+
 
