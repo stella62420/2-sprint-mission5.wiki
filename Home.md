@@ -27,5 +27,5 @@
 - [Middleware 설명](Middleware)
 
 ### 🗃 데이터베이스 구조
-- [ERD 이미지 (도메인별)](ERD-Images)
+- [ERD 이미지](ERD-Images)
 
